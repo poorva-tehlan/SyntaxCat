@@ -29,12 +29,12 @@ cd syntaxcat
 # make the script executable:
 chmod +x syntaxcat.sh 
 # (optional) add it to your path:
-sudo mv syntaxcat.sh /usr/local/bin/syntaxcat
+sudo mv syntax-cat.sh /usr/local/bin/syntaxcat
 ```
 
 ## Usage:
 ```bash
-./syntaxcat.sh ~/example.py
+./syntax-cat.sh ~/example.py
 # if added to path:
 syntaxcat ~/example.py
 ```
